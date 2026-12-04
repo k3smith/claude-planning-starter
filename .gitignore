@@ -1,0 +1,14 @@
+# A safeguard, not a substitute for the intake checklist in SECURITY_AND_DATA_POLICY.md
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+.DS_Store
+__pycache__/
+*.tmp
+*.bak
+scratch/
+exports/
+local-only/

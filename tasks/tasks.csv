@@ -1,0 +1,7 @@
+id,task,owner,status,depends_on,target,area,notes
+T01,Fill in people/ profiles for everyone I delegate to,Me,Not started,,2027-01-10,Setup,
+T02,Write strategy/priorities.md for this year,Me,Not started,,2027-01-10,Setup,
+T03,Literature table for Project A (20 core papers),Alex,In progress,,2027-02-01,Research,"2027-01-08: 12 of 20 done. Brief: briefs/T03-literature-table.md"
+T04,Draft Project A methods section,Me,Not started,T03,2027-02-15,Research,
+T05,Clean and document Project A dataset,Alex,Blocked,,2027-01-20,Research,"2027-01-09: waiting on data access approval"
+T06,Weekly funding scan set up as a scheduled task,Claude,Not started,T02,2027-01-12,Funding,
