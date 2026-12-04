@@ -32,7 +32,7 @@ Everything named Alex, Project A, or T01 to T06 is a fictional example. Replace 
 
 **Option A: with GitHub (recommended)**
 
-1. On this page, click **Use this template > Create a new repository**.
+1. On this page, click **Use this template > Create a new repository**. **Don't click Fork:** a fork of a public repo stays public, so anything you fill in would be visible to everyone.
 2. Make it **private**. Turn on two-factor authentication on your GitHub account.
 3. Install the [Claude GitHub App](https://github.com/apps/claude/installations/select_target) and give it access to the new repo, so Claude can read it (and, if you allow it, commit to it).
 
