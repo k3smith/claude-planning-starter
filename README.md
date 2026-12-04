@@ -39,11 +39,13 @@ Everything named Alex, Project A, or T01 to T06 is a fictional example. Replace 
 **Option B: without GitHub (download the zip)**
 
 1. [Download the zip](https://github.com/k3smith/claude-planning-starter/archive/refs/heads/main.zip) (or click the green **Code** button on this page, then **Download ZIP**).
-2. Unzip it somewhere you keep work files, for example `Documents/claude-planning`. Every file is plain text: open the `.md` files in any text editor (Notepad, TextEdit, VS Code) and `tasks/tasks.csv` in Excel or a text editor.
+2. Unzip it into a work folder (see the note on backups below before you choose where). Every file is plain text: open the `.md` files in any text editor (Notepad, TextEdit, VS Code) and `tasks/tasks.csv` in Excel or a text editor.
 3. Give Claude access to the folder. Install the **Claude desktop app**, and when your project asks for your computer (or when you ask Claude to work in that folder), approve access to the unzipped folder. Claude can then read and edit the files directly, the same way it would commit to a repo.
 4. What to know without GitHub:
    - Your computer needs to be on, with the desktop app running, whenever Claude reads or changes the files. That includes scheduled tasks that use them.
-   - Version history is optional. Keep a backup copy (OneDrive, Dropbox or similar), or ask Claude: *"Set up local version history in this folder and save a version after each change."* That uses Git on your computer, with no GitHub account needed, and Claude does the Git part for you.
+   - Pick **one** way to protect your files, not both:
+     - **A cloud-synced folder** (OneDrive, Dropbox, Google Drive): unzip into it. You get backup, and OneDrive and Dropbox also keep earlier versions of each file. Don't add Git to a synced folder, because syncing can corrupt Git's internal files.
+     - **A plain local folder with version history:** unzip outside any synced folder and ask Claude: *"Set up local version history in this folder and save a version after each change."* Claude runs Git on your computer for you; no GitHub account needed. Back up the folder the way you back up other work.
    - If you can't use the desktop app, upload the files to the project's **Context** instead. Claude then works from that copy: when something changes, ask for the updated file, save it over yours and upload it again.
 
 ### 2. Fill in the basics (about 30 minutes)
