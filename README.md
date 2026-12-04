@@ -40,8 +40,11 @@ Everything named Alex, Project A, or T01 to T06 is a fictional example. Replace 
 
 1. [Download the zip](https://github.com/k3smith/claude-planning-starter/archive/refs/heads/main.zip) (or click the green **Code** button on this page, then **Download ZIP**).
 2. Unzip it somewhere you keep work files, for example `Documents/claude-planning`. Every file is plain text: open the `.md` files in any text editor (Notepad, TextEdit, VS Code) and `tasks/tasks.csv` in Excel or a text editor.
-3. In step 3 below, instead of adding a repo, add the unzipped folder's files to the project's **Context** (click **+** and upload them).
-4. What changes without GitHub: Claude can't save changes back to your files. When something needs updating (tasks, a profile), ask Claude for the updated file, save it over your copy, and re-upload it to the project. Many people move the task list into a spreadsheet Claude keeps for them instead: ask *"Turn tasks.csv into a tracker spreadsheet and keep it updated from now on."* Memory, threads and scheduled tasks work the same.
+3. Give Claude access to the folder. Install the **Claude desktop app**, and when your project asks for your computer (or when you ask Claude to work in that folder), approve access to the unzipped folder. Claude can then read and edit the files directly, the same way it would commit to a repo.
+4. What to know without GitHub:
+   - Your computer needs to be on, with the desktop app running, whenever Claude reads or changes the files. That includes scheduled tasks that use them.
+   - Version history is optional. Keep a backup copy (OneDrive, Dropbox or similar), or ask Claude: *"Set up local version history in this folder and save a version after each change."* That uses Git on your computer, with no GitHub account needed, and Claude does the Git part for you.
+   - If you can't use the desktop app, upload the files to the project's **Context** instead. Claude then works from that copy: when something changes, ask for the updated file, save it over yours and upload it again.
 
 ### 2. Fill in the basics (about 30 minutes)
 
@@ -56,7 +59,7 @@ With GitHub, commit and push. Without it, just save the files.
 ### 3. Create the Claude project with standing instructions
 
 1. In Claude (claude.ai/code or the desktop app), open **Projects** and click **New project**.
-2. Name it (for example "Planning and Priorities"). Under **Context**, click **+** and add your new repo (or, without GitHub, upload your files). Leave the **Project coordinator** toggle on.
+2. Name it (for example "Planning and Priorities"). Under **Context**, click **+** and add your new repo (or, without GitHub, connect or upload your folder). Leave the **Project coordinator** toggle on.
 3. Open Project settings (gear icon) > **Memory > Project instructions** and paste everything below the line in `PROJECT_INSTRUCTIONS.md`.
 4. In your claude.ai settings, make sure memory is turned on.
 
@@ -64,7 +67,7 @@ With GitHub, commit and push. Without it, just save the files.
 
 ### 4. Connect the repo as the source of truth
 
-The instructions tell Claude to read the repo fresh before planning. Test it in the project chat with **Prompt 1** in `PROMPTS.md`. Claude should list the files it read and what is still a placeholder. If it can't read the repo, check that the Claude GitHub App has access to it. (Without GitHub, Claude reads the files you uploaded; skip the commits paragraph below.)
+The instructions tell Claude to read the repo fresh before planning. Test it in the project chat with **Prompt 1** in `PROMPTS.md`. Claude should list the files it read and what is still a placeholder. If it can't read the repo, check that the Claude GitHub App has access to it. (Without GitHub, Claude reads your connected folder or uploaded files. Tell it the same rule about which changes it may save without asking.)
 
 Then decide how commits work (see "Commits" in `ROUTINE.md`) and tell Claude, for example: *"You may commit task-status updates I give you in chat. Everything else needs my OK."*
 
