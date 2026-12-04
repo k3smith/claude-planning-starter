@@ -1,5 +1,7 @@
 # Claude Planning Starter
 
+> **Early version (Dec 2026).** Feedback and suggestions welcome: open an issue.
+
 A template for running your priorities, tasks and delegation with Claude as a chief of staff. You keep the source of truth in this Git repo (people, tasks, goals, data policy); Claude reads it, plans with you in a Claude project, remembers your decisions, and runs recurring scans on a schedule.
 
 Setup takes about an hour. After that, the habit is a few minutes a day.
